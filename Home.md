@@ -36,9 +36,9 @@ Stage 4:
 + Add a general chat
 
 Stage 5:
-+shop system
-+entering towns
-+having NPCs
-+adding a secret boss, that's harder than the actual boss
-+pvp multiplayer
-+text box
++ shop system
++ entering towns
++ having NPCs
++ adding a secret boss, that's harder than the actual boss
++ pvp multiplayer
++ text box
